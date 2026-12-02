@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121f35">
+  <title>December Dream | Nguyễn Thanh Trúc</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="snow" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="background-player" aria-hidden="true">
+    <div id="backgroundMusic"></div>
+  </div>
+  <button id="musicToggle" class="music-toggle hidden" aria-pressed="false">♪ Bật nhạc nền</button>
+  <span id="musicStatus" role="status"></span>
+
+  <section id="welcomeScreen" class="welcome">
+    <time class="date" datetime="12-03">03 <span>/</span> 12</time>
+    <h1>Gửi Thanh Trúc</h1>
+    <p>Tháng mười hai có một ngày thật đặc biệt.<br>Một món quà nhỏ đang đợi bạn.</p>
+    <button id="openGiftBtn" class="gift" aria-label="Mở hộp quà">
+      <span class="bow">∞</span><span class="lid"></span><span class="ribbon"></span>
+    </button>
+    <span class="hint">Chạm vào hộp quà để mở</span>
+  </section>
+
+  <section id="fireworkStage" class="stage hidden" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="stageTitle">
+    <div>
+      <h2 id="stageTitle" lang="en">Happy Birthday,<br><em lang="vi">Thanh Trúc!</em></h2>
+      <p>Hãy ước một điều thật đẹp nhé ✨</p>
+      <div class="stage-actions">
+        <button id="skipFireworksBtn" class="button">Khám phá món quà →</button>
+        <button id="replayStageBtn" class="button button-outline" type="button">✦ Xem lại pháo hoa</button>
+      </div>
+      <p class="hint">Tự chuyển sau 12 giây</p>
+    </div>
+  </section>
+
+  <div id="mainSite" class="hidden site">
+    <header><span lang="en">December Dream</span><time datetime="12-03">03 tháng 12</time></header>
+    <main>
+      <section class="hero">
+        <div class="copy">
+          <h2 class="hero-title" lang="en">Happy <em>Birthday.</em></h2>
+          <h3>Nguyễn Thanh Trúc</h3>
+          <p>Chúc cô gái của ngày 3 tháng 12 luôn có đủ bình yên để mỉm cười, đủ can đảm để theo đuổi những điều mình yêu và thật nhiều niềm vui trên hành trình phía trước.</p>
+          <div class="hero-actions">
+            <a href="#letter" class="button">Một lá thư dành cho bạn ↓</a>
+            <button id="replayFireworksBtn" class="button button-outline" type="button">✦ Xem lại pháo hoa</button>
+          </div>
+        </div>
+        <figure class="portrait">
+          <img src="assets/thanh-truc.png" width="960" height="960" alt="Chân dung Nguyễn Thanh Trúc">
+        </figure>
+      </section>
+
+      <section id="letter" class="letter">
+        <h2>Điều muốn gửi đến Trúc</h2>
+        <button id="letterBtn" class="envelope" aria-expanded="false" aria-controls="letterContent">
+          <span aria-hidden="true">✉</span> Mở thư sinh nhật
+        </button>
+        <div id="letterContent" class="paper hidden">
+          <p>Gửi Thanh Trúc,</p>
+          <p>Chúc mừng sinh nhật nhé! Mong tuổi mới của Trúc sẽ là một chương thật đẹp, có những chuyến đi đáng nhớ, những người chân thành và những ngày bình thường nhưng vẫn đầy hạnh phúc.</p>
+          <p>Mong những điều Trúc đang cố gắng sẽ dần thành hiện thực. Những lúc mệt mỏi, hãy nhớ dành cho bản thân một chút dịu dàng. Chúc Trúc luôn khỏe mạnh, xinh đẹp và tự tin là chính mình.</p>
+          <p>Tháng 12 có thể lạnh, nhưng mong thế giới của Trúc lúc nào cũng ấm áp.</p>
+          <p class="signature">Happy birthday, Thanh Trúc! ♡</p>
+        </div>
+      </section>
+
+      <section class="wishes">
+        <h2>Ba điều dành cho tuổi mới</h2>
+        <div class="cards">
+          <article><span aria-hidden="true">☾</span><h3>Bình yên</h3><p>Những ngày nhẹ nhàng, những giấc ngủ ngon.</p></article>
+          <article><span aria-hidden="true">✧</span><h3>Rực rỡ</h3><p>Tự tin bước đến những giấc mơ của mình.</p></article>
+          <article><span aria-hidden="true">♡</span><h3>Hạnh phúc</h3><p>Luôn gặp những điều và những người tử tế.</p></article>
+        </div>
+        <button id="wishBtn" class="button">✦ Thắp sáng điều ước</button>
+        <p id="wishStatus" role="status"></p>
+      </section>
+    </main>
+    <footer>Dành riêng cho Thanh Trúc · 03.12</footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
